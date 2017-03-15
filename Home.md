@@ -49,10 +49,10 @@ At this point, you are expected to have a JSON config file and a templates direc
 Run the docker image you compiled using those with:
 
 ~~~
-docker run -d -e "GNOME_ENV=prod" -v server.prod.json:/usr/src/api/src/config/server.prod.json:ro -v templates:/usr/src/api/templates:ro impossible/gnome-api:latest 
+docker run -d -e "GNOME_ENV=prod" -v $(pwd)/server.prod.json:/usr/src/api/src/config/server.prod.json:ro -v templates:/usr/src/api/templates:ro impossible/gnome-api:latest 
 ~~~
 
-And you're Gnome server should be running smoothly.
+And your Gnome server should be running smoothly.
 
 
 # Building an app for your own Gnome Network
