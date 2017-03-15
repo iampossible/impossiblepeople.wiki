@@ -18,10 +18,10 @@ The purpose of this article is not to babysit the user through the setup, some t
 git clone https://github.com/iampossible/gnome.git
 ~~~
 
-## Step 2: Build the server
+## Step 2: Get the server
 
 ~~~ {}
-npm run api:build
+docker pull impossible/gnome-api
 ~~~
 
 ## Step 3: Prepare configuration
@@ -49,7 +49,7 @@ At this point, you are expected to have a JSON config file and a templates direc
 Run the docker image you compiled using those with:
 
 ~~~
-docker run -d -e "GNOME_ENV=prod" -v server.prod.json:/usr/src/api/src/config/server.prod.json:ro -v templates:/usr/src/api/templates:ro gnomeapp_api:latest 
+docker run -d -e "GNOME_ENV=prod" -v server.prod.json:/usr/src/api/src/config/server.prod.json:ro -v templates:/usr/src/api/templates:ro impossible/gnome-api:latest 
 ~~~
 
 And you're Gnome server should be running smoothly.
