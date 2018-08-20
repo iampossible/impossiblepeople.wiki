@@ -59,19 +59,19 @@ And your Gnome server should be running smoothly.
 
 Using [Ionic](http://ionicframework.com/)!  
 After setting up your server, you'll want an app to go along with it.  
-The app code resides under the [`ionic-app`](https://github.com/iampossible/gnome/tree/master/ionic-app) directory.
+The app code resides under the [`app`](https://github.com/iampossible/gnome/tree/master/app) directory.
 
 ## Step 1: Create configs
 
-Create an environment configuration file [`ionic-app/config/environment-prod.ts`](https://github.com/iampossible/gnome/tree/master/ionic-app) based on the configuration specifications ([`configs.yml`](https://github.com/iampossible/gnome/blob/master/configs.yml) in the repository's root).
+Create an environment configuration file [`app/src/Environment.ts`](https://github.com/iampossible/gnome/tree/master/app) based on the configuration specifications ([`configs.yml`](https://github.com/iampossible/gnome/blob/master/configs.yml) in the repository's root).
 
 ## Step 2: Rebrand
 
-Replace the logo and splash screen in the [`resources dir`](https://github.com/iampossible/gnome/tree/master/ionic-app) with your own artwork.
+Replace the logo and splash screen in the [`resources dir`](https://github.com/iampossible/gnome/tree/master/app) with your own artwork.
 
 ## Step 3: Replace the legal pages (Privacy Policy and Terms And Conditions)
 
-Replace the [PrivacyPolicyPage.html](https://github.com/iampossible/gnome/blob/master/ionic-app/src/app/pages/ProfilePage/SettingsPage/PreferencesPage/PrivacyPolicyPage/PrivacyPolicyPage.html) and [TermsConditionsPage.html](https://github.com/iampossible/gnome/blob/master/ionic-app/src/app/pages/ProfilePage/SettingsPage/PreferencesPage/TermsConditionsPage/TermsConditionsPage.html) pages with your own legal wordings.
+Replace the [privacy-policy.html](https://github.com/iampossible/gnome/blob/master/app/src/app/pages/privacy-policy) and [terms-conditions.html](https://github.com/iampossible/gnome/blob/master/ionic-app/src/app/pages/terms-conditions) pages with your own legal wordings.
 
 ## Step 4: Build the app
 
